@@ -1,9 +1,9 @@
-# Hi, I’m Rucha Kanawade 👋
+# Hi, I’m Prithvi Haware 👋
 
 ---
 
 ## 👩‍💻 About me
-I’m **Rucha Kanawade** — an aspiring software and data enthusiast who loves building clean, useful projects that solve real problems. I enjoy learning full‑stack development, data analysis, and practical machine‑learning applications that intersect with engineering workflows.
+I’m **Prithvi Haware** — an aspiring software and data enthusiast who loves building clean, useful projects that solve real problems. I enjoy learning full‑stack development, data analysis, and practical machine‑learning applications that intersect with engineering workflows.
 
 ## 🌱 I’m learning
 - Advanced Python (data pipelines, profiling)
@@ -18,17 +18,13 @@ I’m **Rucha Kanawade** — an aspiring software and data enthusiast who loves 
 - **Tools:** Git, Docker, GitHub Actions, SQL, Jupyter Notebook
 
 ## 💼 Featured projects
-1. **Obstacle Avoiding Robot** — Autonomous robot using Arduino and sensors — [View Repo](https://github.com/rucha-kanawade/obstacle-avoiding-robot)
-2. **AirSense – Personal Air Quality Monitor** — IoT-based low-cost air quality monitoring device — [View Repo](https://github.com/rucha-kanawade/airsense-monitor)
-3. **Predictive Maintenance (Mechanical + IT crossover)** — Machine learning model for predicting machine failures — [View Repo](https://github.com/rucha-kanawade/predictive-maintenance)
-
-## 📊 GitHub Stats
-![Rucha's GitHub stats](https://github-readme-stats.vercel.app/api?username=rucha-kanawade&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rucha-kanawade&layout=compact&theme=tokyonight)
+1. **Obstacle Avoiding Robot** — Autonomous robot using Arduino and sensors
+2. **AirSense – Personal Air Quality Monitor** — IoT-based low-cost air quality monitoring device
+3. **Predictive Maintenance (Mechanical + IT crossover)** — Machine learning model for predicting machine failures
 
 ## 📫 Contact
-- LinkedIn: [linkedin.com/in/rucha-kanawade-49bb38264](https://www.linkedin.com/in/rucha-kanawade-49bb38264)
-- Email: rucha.kanawade@mitaoe.ac.in
+- LinkedIn: 
+- Email: 202301090032@mitaoe.ac.in
 
 ---
 ✨ Always curious, always building!
